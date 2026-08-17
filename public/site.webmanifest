@@ -1,0 +1,17 @@
+{
+  "name": "Arsoware — Yazılım & Dijital Çözümler",
+  "short_name": "Arsoware",
+  "description": "Firmalar için web, mobil ve size özel yazılım çözümleri.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060912",
+  "theme_color": "#060912",
+  "icons": [
+    {
+      "src": "/logo/arsoware-logo-stacked.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
